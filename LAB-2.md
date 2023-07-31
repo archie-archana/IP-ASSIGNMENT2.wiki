@@ -10,6 +10,8 @@ b)
 
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/89736805-2606-465d-8859-e24da51faf49)
 
+> 8 packets are sent in order to obtain more reliable and accurate measurement of network performance and latency to specific destination 
+
 c)
 
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/4c75e424-6d09-4ce5-8721-c16aa506aeac)
@@ -21,9 +23,12 @@ Pinging localhost tests the computer's networking connection and sends a signal 
 
 TRACERT 
 
+Traceroute shows us the path traffic takes to reach the website. It also displays the delays that occur at each stop.
+
 A)
 
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/b2e7cdf7-1c45-48ef-b4ff-cc133290bab5)
+
 
 
 B)
@@ -32,9 +37,19 @@ B)
 
 
 
+> The system is 13 hops away from google.com
+
+2.Wait for a while and execute the same command again. Is the output the same as the first time? Observe and compare the difference and explain the reason.
+No
+Different hosts are on different networks and paths are longer sometimes.Different providers have their own rules about whose traffic they are willing to carry, so the path you take may be chosen for business reasons, not necessarily because it's the shortest.The packets are sent at different time range.
+
+
 ***
 
 # NETSTAT
+
+Netstat command displays various network related information such as network connections, routing tables, interface statistics, masquerade connections, multicast memberships 
+
 
 a)
 
@@ -57,6 +72,9 @@ b)
 
 NSLOOKUP
 
+Displays information that you can use to diagnose Domain Name System (DNS) infrastructure. Before using this tool, you should be familiar with how DNS works. The nslookup command-line tool is available only if you have installed the TCP/IP protocol.
+
+
 a)
 
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/d7b17005-d6ac-4577-9347-aaf28721daae)
@@ -76,6 +94,8 @@ c)
 ***
 
 ARP AND RARP
+
+Displays and modifies entries in the Address Resolution Protocol (ARP) cache. The ARP cache contains one or more tables that are used to store IP addresses and their resolved Ethernet or Token Ring physical addresses.
 
 a)
 
