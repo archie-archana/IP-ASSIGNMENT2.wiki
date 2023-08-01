@@ -16,6 +16,8 @@ c)
 
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/4c75e424-6d09-4ce5-8721-c16aa506aeac)
 
+
+
 Pinging localhost tests the computer's networking connection and sends a signal to our own computer which test connection between card and computer software.
 
 
@@ -200,6 +202,17 @@ b)
 
 4.
 ![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/140df5cc-2c7e-4ac4-944f-fde978a08f4e)
+
+
+c)
+
+![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/a93be4ed-2e08-4116-898e-19e4bba2fee4)
+
+
+d)
+
+
+![image](https://github.com/archie-archana/IP-ASSIGNMENT2/assets/140914702/78aa94ec-b6ba-4162-ae87-fa217627f963)
 
 
 
